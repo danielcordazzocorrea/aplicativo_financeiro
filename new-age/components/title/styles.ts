@@ -5,5 +5,6 @@ export const styles = StyleSheet.create({
         fontSize: 30,
         fontWeight: 'bold',
         color: '#fff',
+        textAlign: 'center',
     },
 });

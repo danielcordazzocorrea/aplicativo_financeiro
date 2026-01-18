@@ -1,0 +1,19 @@
+import { View, TextInputProps, TextInput } from 'react-native';
+import { styles } from './styles';
+
+type Props = TextInputProps & {
+    placeholder?: string;
+};
+
+export function Input({ placeholder, ...rest }: Props) {
+    return (
+        <View>
+            <TextInput
+                style={styles.input}
+                placeholder={placeholder}
+                placeholderTextColor="#999"
+                {...rest}   
+            />
+        </View>
+    );
+}

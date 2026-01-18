@@ -5,7 +5,7 @@ export const styles = StyleSheet.create({
         flex: 1,
         justifyContent: 'center',
         alignItems: 'center',
-        gap: 20,
+        gap: 30,
         backgroundColor: '#1A237E',
     },
     title: {
@@ -13,4 +13,8 @@ export const styles = StyleSheet.create({
         fontWeight: 'bold',
         color: '#fff',
     },
+    screen: {
+        flex: 1,
+        backgroundColor: '#1A237E',
+    }
 });
